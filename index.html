@@ -458,11 +458,11 @@
         bounds_group.addLayer(layer_Landuse_6);
         map.addLayer(layer_Landuse_6);
         var overlaysTree = [
-            {label: 'Landuse<br /><table><tr><td style="text-align: center;"><img src="legend/Landuse_6_พนทเกษตร0.png" /></td><td>พื้นที่เกษตร</td></tr><tr><td style="text-align: center;"><img src="legend/Landuse_6_พนทปา1.png" /></td><td>พื้นที่ป่า</td></tr><tr><td style="text-align: center;"><img src="legend/Landuse_6_พนทเบดเตลต2.png" /></td><td>พื้นที่เบ็ดเตล็ต</td></tr><tr><td style="text-align: center;"><img src="legend/Landuse_6_พนทชมชนและสงปลกสราง3.png" /></td><td>พื้นที่ชุมชนและสิ่งปลูกสร้าง</td></tr><tr><td style="text-align: center;"><img src="legend/Landuse_6_พนทนำ4.png" /></td><td>พื้นที่น้ำ</td></tr></table>', layer: layer_Landuse_6},
-            {label: '<img src="legend/Drou_mnr_5.png" /> Drou_mnr', layer: layer_Drou_mnr_5},
-            {label: '<img src="legend/Flood_mnr_4.png" /> Flood_mnr', layer: layer_Flood_mnr_4},
-            {label: '<img src="legend/Stream_3.png" /> Stream', layer: layer_Stream_3},
-            {label: '<img src="legend/mnr_2.png" /> mnr', layer: layer_mnr_2},
+			{label: '<img src="legend/mnr_2.png" /> ขอบเขตตำบล', layer: layer_mnr_2},
+            {label: 'การใช้ประโยชน์ที่ดิน<br /><table><tr><td style="text-align: center;"><img src="legend/Landuse_6_พนทเกษตร0.png" /></td><td>พื้นที่เกษตร</td></tr><tr><td style="text-align: center;"><img src="legend/Landuse_6_พนทปา1.png" /></td><td>พื้นที่ป่า</td></tr><tr><td style="text-align: center;"><img src="legend/Landuse_6_พนทเบดเตลต2.png" /></td><td>พื้นที่เบ็ดเตล็ต</td></tr><tr><td style="text-align: center;"><img src="legend/Landuse_6_พนทชมชนและสงปลกสราง3.png" /></td><td>พื้นที่ชุมชนและสิ่งปลูกสร้าง</td></tr><tr><td style="text-align: center;"><img src="legend/Landuse_6_พนทนำ4.png" /></td><td>พื้นที่น้ำ</td></tr></table>', layer: layer_Landuse_6},
+            {label: '<img src="legend/Stream_3.png" /> เส้นทางน้ำ', layer: layer_Stream_3},
+			{label: '<img src="legend/Drou_mnr_5.png" /> พื้นที่ภัยแล้ง', layer: layer_Drou_mnr_5},
+            {label: '<img src="legend/Flood_mnr_4.png" /> พื้นที่น้ำท่วม', layer: layer_Flood_mnr_4},
             {label: "Google Satellite", layer: layer_GoogleSatellite_1},
             {label: "Google Maps", layer: layer_GoogleMaps_0},]
         var lay = L.control.layers.tree(null, overlaysTree,{
